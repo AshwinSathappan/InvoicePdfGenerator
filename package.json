@@ -1,0 +1,34 @@
+{
+  "name": "encore-ts-starter",
+  "private": true,
+  "type": "module",
+  "version": "0.0.1",
+  "description": "Encore Typescript Starter",
+  "license": "MPL-2.0",
+  "devDependencies": {
+    "@symfony/webpack-encore": "^5.1.0",
+    "@types/node": "^20.5.7",
+    "@types/qrcode": "^1.5.5",
+    "ts-loader": "^9.5.2",
+    "ts-node": "^10.9.2",
+    "tsconfig-paths": "^4.2.0",
+    "typescript": "^5.8.3"
+  },
+  "dependencies": {
+    "@types/express": "^5.0.2",
+    "encore.dev": "^1.48.3",
+    "express": "^5.1.0",
+    "fs": "^0.0.1-security",
+    "handlebars": "^4.7.8",
+    "path": "^0.12.7",
+    "puppeteer": "^24.10.0",
+    "qrcode": "^1.5.4"
+  },
+  "scripts": {
+    "dev": "encore dev",
+    "build": "encore production"
+  },
+  "main": "app.js",
+  "keywords": [],
+  "author": ""
+}

@@ -1,0 +1,166 @@
+{
+    "clientId": "i9Dmo3Ix4K",
+    "documentId": "220",
+    "isShipmentAndBuyerAddressSame": false,
+    "documentIssueDate": "2024-08-18",
+    "documentIssueTime": "02:30:00Z",
+    "currency": "MYR",
+    "invoiceStartDate": "2024-06-01",
+    "invoiceEndDate": "2024-06-01",
+    "invoiceFrequency": "DAILY",
+    "sellerTinNumber": "C21540299050",
+    "sellerRegistrationIdType": "BRN",
+    "sellerRegistrationId": "200901037548",
+    "buyerTinNumber": "C26674071050",
+    "buyerRegistrationIdType": "BRN",
+    "buyerRegistrationId": "200901037548",
+    "supplierDetails": {
+      "industryCode": "01111",
+      "industryDescription": "Growing of maize",
+      "organizationName": "Supplier Company",
+      "phoneNumber": "+60 987654321",
+      "email": "supplier@example.com"
+    },
+    "buyerDetails": {
+      "organizationName": "Buyer Company",
+      "phoneNumber": "+60 987654321",
+      "email": "aaf@complyance.io"
+    },
+    "buyerAddress": {
+      "addressLine1": "123 Supplier Street",
+      "addressLine2": "Suite 100",
+      "addressLine3": "Suite 100",
+      "city": "Kuala Lumpur",
+      "state": "JOHOR",
+      "postalCode": "50480",
+      "country": "MYS"
+    },
+    "sellerAddress": {
+      "addressLine1": "123 Supplier Street",
+      "addressLine2": "Suite 100",
+      "addressLine3": "Suite 100",
+      "city": "Kuala Lumpur",
+      "state": "JOHOR",
+      "postalCode": "50480",
+      "country": "MYS"
+    },
+    "documentLineItems": [
+      {
+        "lineItemId": "1",
+        "description": "Product 1",
+        "unitPrice": "100",
+        "quantity": "2",
+        "lineTotalExcludingTax": "180",
+        "totalTax": "18",
+        "discountAmount": "40",
+        "discountPercent": "20",
+        "chargePercent": "10",
+        "chargeAmount": "20",
+        "lineItemSubtotal": "200",
+        "taxPercentage": "10",
+        "taxExemptionReason": "invalid",
+        "taxType": "05",
+        "taxCode": "OTH",
+        "commodityClassificationCode": "001",
+        "lineNote": "Note for the line item",
+        "linePOReference": "PO123456",
+        "lineSupplyStartDate": "2024-06-01",
+        "lineSupplyEndDate": "2024-06-10"
+      }
+    ],
+    "usedTaxTypes": [
+      {
+        "taxableAmount": "180",
+        "taxAmount": "18",
+        "taxType": "05",
+        "percent": "10",
+        "taxCode": "OTH"
+      }
+    ],
+    "totalExcludingTax": "170",
+    "totalTaxableAmount": "180",
+    "totalTaxAmount": "17",
+    "discountOnDocumentTotal": "0",
+    "invoiceAdditionalDiscountAmount": "20",
+    "invoiceAdditionalChargeAmount": "10",
+    "invoiceMethod": "peppol",
+    "taxTotal": "17",
+    "documentTotal": "187",
+    "isShippingAndBuyerAddressSame": true,
+    "shippingRecipientRegistrationNumber": "12345",
+    "shippingRecipientLocationId": "0230:0501J3Q5CDECCSKFFSPMP9WGJ0H0",
+    "shippingRecipientTin": "2314567",
+    "shippingRecipientAddress": {
+      "addressLine1": "123 Supplier Street",
+      "addressLine2": "Suite 100",
+      "addressLine3": "Suite 100",
+      "city": "Kuala Lumpur",
+      "state": "JOHOR",
+      "postalCode": "50480",
+      "country": "MYS"
+    },
+    "deliveryDate": "2024-07-22",
+    "isSellerInvRepresenting": false,
+    "sellerInvRepName": "sellerinvrepname",
+    "sellerRepTaxId": "234567",
+    "sellerInvRepAddress": {
+      "addressLine1": "123 Supplier Street",
+      "addressLine2": "Suite 100",
+      "addressLine3": "Suite 100",
+      "city": "Kuala Lumpur",
+      "state": "07",
+      "postalCode": "50480",
+      "country": "MYS"
+    },
+    "isPayeePresent": false,
+    "paymentId": "4532",
+    "supplierBankAccountNumber": "123454",
+    "payeeBankAccountBranch": "peppol",
+    "documentUuid": "TM92RYF5WM59PYG0ZMNABN5J10",
+    "isExport": true,
+    "customReferenceNumber1": "12123",
+    "incoTerms": "ABC",
+    "freeTradeAgreement": "free trade Aggrement",
+    "customReferenceNumber2": "21332",
+    "totalPayableAmount": "187",
+    "prePaymentAmount": "0",
+    "submissionId": "NX3JNYRXMNSY0RWVYMNABN5J10",
+    "paymentMeans": "01",
+    "keyName": "i9Dmo3Ix4K",
+    "longId": "A44TAXW6R1PW4CGKZMNABN5J10LArhD51724072154",
+    "documentStatus": "Valid",
+    "complyanceStatus": "VALIDATED",
+    "shipmentId": "0113093",
+    "buyerParticipantId": "0230:01202401024823",
+    "supplierParticipantId": "0230:01202401024823",
+    "lhdnDocumentUlid": "QQHFGZ9XY7WDWJAKE5913J3J10",
+    "validationDateTime": "2024-07-24T15:31:53Z",
+    "validationLink": "http://preprod-api.myinvois.hasil.gov.my/TM92RYF5WM59PYG0ZMNABN5J10/A44TAXW6R1PW4CGKZMNABN5J10LArhD51724072154",
+    "previousInvoiceIssueDate": "2024-06-01",
+    "previousInvoiceReference": "INV123456",
+    "validationResults": {
+      "status": "Valid",
+      "validationSteps": [
+        {
+          "status": "Valid",
+          "name": "Step03-Duplicated Submission Validator"
+        },
+        {
+          "status": "Valid",
+          "name": "Step-07. Code Field Validator"
+        },
+        {
+          "status": "Valid",
+          "name": "Step14-Taxpayer Profile Validator"
+        },
+        {
+          "status": "Valid",
+          "name": "Step 19-Document References Validator"
+        },
+        {
+          "status": "Valid",
+          "name": "Step 20-Document Currency Validator"
+        }
+      ]
+    }
+  }
